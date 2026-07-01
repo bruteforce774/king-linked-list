@@ -21,6 +21,13 @@ int main() {
   new_node->value = 20; // the node needs a value
   new_node->next = first; // now the nodes are linked
   first = new_node; // now first can reach the whole chain
+  
+  // print list, last in first out (LIFO)  
+  struct node *cur = first;
+  while(cur) {
+    printf("%d\n", cur->value);
+    cur = cur->next;
+  }
 
   return 0;
 }
